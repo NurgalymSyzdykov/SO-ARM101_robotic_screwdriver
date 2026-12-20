@@ -3,6 +3,13 @@ A screwdriver attachment for robotic arm SO-101
 
 ![Attachment on a real SO-101 Arm](pictures/screwdriver_on_arm.png)
 
+
+Unscrew demo on a real TOSHIBA hard disk drive with T8H Torx
+
+https://github.com/user-attachments/assets/beadc6af-8448-452a-b313-244cc5646b2e
+
+
+
 Parts list:
 - Magnets: 2 × neodymium disc magnets, 6 × 2 mm, solid, stacked and fixed with epoxy (**).
 - Mounting screws: 4 × M3 × 10 mm socket head cap screws, DIN 912 / ISO 4762, class 12.9 (head Ø5.5 mm, height 3 mm, 2.5 mm hex socket).
