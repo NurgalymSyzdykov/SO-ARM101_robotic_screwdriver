@@ -6,8 +6,9 @@ A screwdriver attachment for robotic arm SO-101
 
 Unscrew demo on a real TOSHIBA hard disk drive with T8H Torx
 
-https://github.com/user-attachments/assets/beadc6af-8448-452a-b313-244cc5646b2e
+https://github.com/user-attachments/assets/830673f3-909f-415e-ba4d-bc54fdcadd3e
 
+https://github.com/user-attachments/assets/beadc6af-8448-452a-b313-244cc5646b2e
 
 
 Parts list:
