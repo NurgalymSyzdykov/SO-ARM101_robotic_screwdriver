@@ -29,3 +29,8 @@ There are two versions of 3D bit screwdriver attachment in the repo:
    ![Attachment with closed pocket](3d_model/figures/sts3215_screwdriver_chuck_closed_pocket.svg)
 
 The version with an open pocket is easier to print because it does not require you to stop 3D printing in order to insert neodymium disc magnets. But it does require you to use epoxy glue after you insert magnets in order to keep them in place. This version was used on a real robot. If you use the closed version, please pause the print just before the layer that starts at z = 7.8 mm. Most slicers label layers by their top height, so with 0.2 mm layers the pause goes at the layer marked 8.0 mm in PrusaSlicer, OrcaSlicer or Bambu Studio. In the slicer preview, make sure the magnet pocket is still open on the last layer before the pause and is covered on the next one. 
+
+
+## License
+Copyright 2026 Nurgalym Syzdykov.
+The models, drawings and documentation are licensed under the [Apache License 2.0](LICENSE).
