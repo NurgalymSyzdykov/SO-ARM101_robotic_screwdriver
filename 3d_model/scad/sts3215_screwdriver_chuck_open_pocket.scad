@@ -1,3 +1,5 @@
+// Copyright 2026 Nurgalym Syzdykov
+// SPDX-License-Identifier: Apache-2.0
 // Screwdriver chuck for the Feetech STS3215 disc horn (SO-ARM101 gripper servo).
 //
 // STS3215 horn, measured on a real horn (Dec 2026):
