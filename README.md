@@ -11,6 +11,9 @@ https://github.com/user-attachments/assets/830673f3-909f-415e-ba4d-bc54fdcadd3e
 https://github.com/user-attachments/assets/beadc6af-8448-452a-b313-244cc5646b2e
 
 
+Videos on YouTube: [removing a hard drive screw](https://www.youtube.com/shorts/kUbSoWxgkpM), [close-up](https://www.youtube.com/shorts/xwI8-ZC1yTE)
+
+
 Parts list:
 - Magnets: 2 × neodymium disc magnets, 6 × 2 mm, solid, stacked and fixed with epoxy (**).
 - Mounting screws: 4 × M3 × 10 mm socket head cap screws, DIN 912 / ISO 4762, class 12.9 (head Ø5.5 mm, height 3 mm, 2.5 mm hex socket).
